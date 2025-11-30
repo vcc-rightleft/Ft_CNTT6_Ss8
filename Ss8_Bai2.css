@@ -1,0 +1,43 @@
+*{
+  margin: 0;padding: 0;box-sizing: border-box;
+  
+}
+html{
+  font-family: Arial, Helvetica, sans-serif;
+ background: #856594;
+background: linear-gradient(90deg, rgba(133, 101, 148, 1) 0%, rgba(199, 87, 186, 1) 46%, rgba(237, 83, 83, 1) 100%);
+}
+table{
+  padding: 30px;
+}
+td{
+  width: 150px;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+input{
+  background: transparent;
+  padding: 10px;
+  border:2px solid rgb(169, 165, 172);
+  border-radius: 5px;
+  margin-top: 10px;
+  outline: none;
+}
+textarea{
+  background: transparent;
+    border:2px solid rgb(169, 165, 172);
+  border-radius: 5px;
+  width: 100%;
+  height: 100px;
+  margin-top: 10px;
+}
+label{
+  color: white;
+}
+
+button{
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: none;
+  margin-top: 10px;
+}

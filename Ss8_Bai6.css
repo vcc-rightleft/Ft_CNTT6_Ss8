@@ -1,0 +1,76 @@
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #202124;
+  font-family: Arial, sans-serif;
+}
+
+.search-container {
+  width: 100%;
+  max-width: 600px;
+  padding: 20px;
+}
+
+.search-bar {
+  background-color: #ffffff;
+  height: 48px;
+  border-radius: 24px;
+  display: flex;
+  align-items: center;
+  padding: 0 15px;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.1);
+}
+
+.search-icon {
+  color: #9aa0a6;
+  margin-right: 15px;
+  margin-left: 5px;
+  font-size: 16px;
+}
+
+.search-input {
+  flex-grow: 1;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  color: #3c4043;
+}
+
+.search-input::placeholder {
+  color: #5f6368;
+}
+
+.right-icons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-right: 5px;
+}
+
+.right-icons i {
+  font-size: 18px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.right-icons i:hover {
+  transform: scale(1.1);
+}
+
+.fa-microphone {
+  background: -webkit-linear-gradient(#4285F4, #DB4437, #F4B400, #0F9D58);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: #4285F4;
+}
+
+.fa-camera {
+  background: -webkit-linear-gradient(#4285F4, #DB4437);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: #EA4335;
+}
